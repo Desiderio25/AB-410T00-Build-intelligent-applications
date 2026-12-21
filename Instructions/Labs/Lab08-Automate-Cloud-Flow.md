@@ -62,12 +62,6 @@ Not all new Work Orders will have a technician assigned yet — some will be una
     - **Operator**: is not equal to
     - **Value** (right side): leave blank (empty string)
 
-1. With the condition still selected, open the **Copilot** pane (if it isn't already open) by selecting the Copilot icon in the upper-right corner of the flow designer. Enter the following prompt:
-
-    `Explain what this condition does.`
-
-    Copilot should return a response similar to: *"The condition checks if the field contoso_assignedtechnician_value is not empty. If a technician is assigned, the actions inside the True branch will run. If no technician is assigned, the actions inside the False branch will run."*
-
 ## Task 4: Add the email notification action
 
 1. In the **True** branch of the condition, select the plus sign to add an action.
