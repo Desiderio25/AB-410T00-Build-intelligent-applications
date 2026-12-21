@@ -49,7 +49,7 @@ Power Pages includes a Copilot-powered site creation experience. Instead of star
 
 1. Open [**Power Pages**](https://make.powerpages.microsoft.com) at `https://make.powerpages.microsoft.com` and sign in with your Microsoft account. (If prompted, select **Get started**, select **Other** for Industry, and then select **Next**.)
 
-1. Confirm you are in your **Dev One** environment using the environment picker in the top right.
+1. Confirm you are in your training environment using the environment picker in the top right.
 
 1. You'll see a prompt box that says **Describe the site you want and let AI create the first draft**. Enter the following prompt:
 

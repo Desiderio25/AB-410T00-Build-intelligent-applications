@@ -30,7 +30,7 @@ Security roles in Dataverse control what records each user can read, create, upd
 
 1. In the left navigation, select **Manage**, then select **Environments**.
 
-1. Select your **Dev One** environment.
+1. Select your training environment.
 
 1. Select **Settings** in the command bar.
 
