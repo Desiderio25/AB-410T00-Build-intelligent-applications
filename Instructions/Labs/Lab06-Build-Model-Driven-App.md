@@ -178,6 +178,14 @@ Dashboards let managers see their most important data at a glance in a single pa
 
 1. Name the dashboard `Service Manager Dashboard`.
 
+   > **Note:**
+   > If the designer is blank and the List and Chart tiles don't appear, ask your instructor or browser administrator for help. One possible cause is that browser-native XSLT is disabled; the administrator can evaluate the temporary [Microsoft Edge XSLTEnabled policy](https://learn.microsoft.com/deployedge/microsoft-edge-policies/xsltenabled) for the lab browser. Reopen the designer after any approved policy change. If the tiles appear, continue below.
+   >
+   > If the designer still doesn't work, close it without saving and use the view and chart directly in the app instead:
+   > 1. Return to the model-driven app designer and select **Work Orders view** in the **Pages** pane.
+   > 1. In the right properties pane, select **Charts**. If **Requests by Priority** is under **Not in this app**, select its ellipsis and then **Add**.
+   > 1. Select **Save**, skip the remaining dashboard steps, and continue to Task 8. This alternative doesn't create a dashboard; you'll switch views to see the high-priority queue and the chart.
+
 1. In the left column component, select the **List** icon (the grid icon in the center of the panel). Configure it and select **Add**:
     - **Record type**: Work Orders
     - **View**: High Priority Work Orders
@@ -220,4 +228,6 @@ Dashboards let managers see their most important data at a glance in a single pa
 
 1. Select **Save & Close** and confirm the new record appears in the **Active Work Orders** view.
 
-1. Select **Service Manager Dashboard.** Your pie chart should have updated to show a Low priority work order.
+1. If you created the dashboard, select **Service Manager Dashboard**. Your pie chart should have updated to show a Low priority work order.
+
+   If you used the alternative because the designer was blank, select **Work Orders**, choose the **Active Work Orders** view, and select **Show Chart** on the command bar. Select the **Requests by Priority** system chart and confirm it shows a Low priority work order. The chart reflects the selected view, so use **High Priority Work Orders** in the view selector to return to the high-priority queue.
