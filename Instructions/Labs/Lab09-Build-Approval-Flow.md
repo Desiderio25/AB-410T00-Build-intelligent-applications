@@ -37,7 +37,7 @@ You'll build an approval flow that triggers when a Work Order's priority is set 
 
 Before building the condition, you need to find the integer value that Dataverse stores for **Critical** priority. Power Automate receives this integer when the trigger fires, not the display label.
 
-1. Open a new browser tab and go to [**Power Apps**](https://make.powerapps.com) at `https://make.powerapps.com`. Ensure you are in your **Dev One** environment.
+1. Open a new browser tab and go to [**Power Apps**](https://make.powerapps.com) at `https://make.powerapps.com`. Ensure you are in your training environment.
 
 1. In the left navigation, select **Tables** and open the **Work Order** table.
 
@@ -138,7 +138,7 @@ Now you'll add actions for both the approved and rejected paths.
 
 1. Select **Test** > **Manually** > **Test**.
 
-1. Open a new browser tab and go to [**Power Apps**](https://make.powerapps.com) at `https://make.powerapps.com`. Ensure you are in your **Dev One** environment.
+1. Open a new browser tab and go to [**Power Apps**](https://make.powerapps.com) at `https://make.powerapps.com`. Ensure you are in your training environment.
 
 1. Open the **Contoso Service Management** model-driven app. Select **Work orders** to navigate to the Work Orders page and select **+ New** to create a new Work Order using the form:
     - **Customer Name**: `Northwind Traders`

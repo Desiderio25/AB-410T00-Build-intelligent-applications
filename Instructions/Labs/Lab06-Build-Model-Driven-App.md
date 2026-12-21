@@ -23,7 +23,7 @@ A model-driven app is the right tool for this — it's built directly on your Da
 
 1. Open [**Power Apps**](https://make.powerapps.com) at `https://make.powerapps.com` and sign in with your Microsoft account.
 
-1. Confirm you are in your **Dev One** environment.
+1. Confirm you are in your training environment.
 
 1. In the left navigation, select **Solutions**.
 

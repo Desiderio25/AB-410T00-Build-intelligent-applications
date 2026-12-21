@@ -20,13 +20,13 @@ Contoso service managers need to find open Work Orders, review priorities and te
 You also inspect the plan-generated solution and your Contoso solution in Power Apps. In the bonus task, a second agent helps you compare your observations. Dataverse knowledge provides record context, not a complete inventory of your plan, apps, flows, or security configuration.
 
 > **Important:**
-> This lab uses the new Microsoft Copilot harness experience with **Build**, **Preview**, **Evaluate**, and **Monitor** tabs. Don't switch to Classic Experience. You test both agents in **Preview** without publishing or embedding them in an app. Your **Dev One** environment must have Copilot Credits available for creating and testing agents. If the required experience, permissions, or capacity isn't available, ask your instructor before continuing.
+> This lab uses the new Microsoft Copilot harness experience with **Build**, **Preview**, **Evaluate**, and **Monitor** tabs. Don't switch to Classic Experience. You test both agents in **Preview** without publishing or embedding them in an app. Your training environment must have Copilot Credits available for creating and testing agents. If the required experience, permissions, or capacity isn't available, ask your instructor before continuing.
 
 ## Task 1: Open Copilot Studio and check your environment
 
 1. Open [**Copilot Studio**](https://copilotstudio.microsoft.com/) and sign in with the work or school account provided for your lab.
 
-1. Confirm you are in your **Dev One** environment.
+1. Confirm you are in your training environment.
 
 1. In a separate tab, open [**Power Apps**](https://make.powerapps.com/), select the same environment, and open **Solutions** > **Contoso Field Services**.
 

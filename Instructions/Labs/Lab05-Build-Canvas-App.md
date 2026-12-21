@@ -23,7 +23,7 @@ You'll build this app connected to the Work Order table you created in Lab 3, wi
 
 1. Open [**Power Apps**](https://make.powerapps.com) at `https://make.powerapps.com` and sign in with your Microsoft account.
 
-1. Confirm you are in your **Dev One** environment.
+1. Confirm you are in your training environment.
 
 1. In the left navigation, select **+ Create**.
 
@@ -230,7 +230,7 @@ Now you'll wire the flow to the canvas app and display the AI suggestion on scre
 1. On the detail screen, select **Suggest Priority**. After a few seconds, the label should display a suggested priority based on the issue description.
 
    > **Note:**
-   > AI Builder prompt actions require an AI Builder capacity allocation in your environment. If the flow fails with a licensing error, check with your administrator or use a trial capacity add-on. Results may vary — the AI suggestion is a starting point, not a definitive answer.
+   > AI Builder prompt actions require eligible AI capacity in your environment. If the flow fails with a licensing or capacity error, check with your administrator. Results may vary — the AI suggestion is a starting point, not a definitive answer.
 
 1. If needed, update the Priority value to match the suggestion, and then select **Save**.
 

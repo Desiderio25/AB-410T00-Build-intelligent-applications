@@ -22,7 +22,7 @@ You'll create a cloud flow that runs automatically whenever a new Work Order rec
 
 1. Open [**Power Automate**](https://make.powerautomate.com) at `https://make.powerautomate.com` and sign in with your Microsoft account.
 
-1. Confirm you are in your **Dev One** environment using the environment picker.
+1. Confirm you are in your training environment using the environment picker.
 
 1. In the left navigation, select **+ Create**.
 
@@ -121,7 +121,7 @@ Not all new Work Orders will have a technician assigned yet — some will be una
 
 1. Select **Manually** and then **Test**.
 
-1. Open a new browser tab and go to [**Power Apps**](https://make.powerapps.com) at `https://make.powerapps.com`. Ensure you are in your **Dev One** environment.
+1. Open a new browser tab and go to [**Power Apps**](https://make.powerapps.com) at `https://make.powerapps.com`. Ensure you are in your training environment.
 
 1. Open the **Contoso Service Management** model-driven app. Select **Work orders** to navigate to the Work Orders page and select **+ New** to create a new Work Order using the form:
     - **Customer Name**: `Fabrikam Industries`

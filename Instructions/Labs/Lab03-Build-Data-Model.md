@@ -25,7 +25,7 @@ All components you build in this course — tables, apps, flows, and pages — b
 
 1. Open [**Power Apps**](https://make.powerapps.com) at `https://make.powerapps.com` and sign in with your Microsoft account.
 
-1. Confirm you are in the **Dev One** environment using the environment picker in the top-right corner.
+1. Confirm you are in your training environment using the environment picker in the top-right corner.
 
 1. In the left navigation, select **Solutions**.
 
@@ -121,7 +121,7 @@ Now you add the columns needed to capture the details of each Work Order.
 
 You'll need some data in the Work Order table to test the canvas app you build in the next lab. Add a few sample records now.
 
-1. Open [**Power Apps**](https://make.powerapps.com) at `https://make.powerapps.com` and confirm you are in the **Dev One** environment.
+1. Open [**Power Apps**](https://make.powerapps.com) at `https://make.powerapps.com` and confirm you are in your training environment.
 
 1. In the left navigation, select **Solutions**, then open the **Contoso Field Services** solution.
 
@@ -156,7 +156,7 @@ You'll need some data in the Work Order table to test the canvas app you build i
 
 Before moving on, confirm the following:
 
-- The **Contoso Field Services** solution exists in the **Dev One** environment
+- The **Contoso Field Services** solution exists in your training environment
 - The **Work Order** table exists with custom columns including Priority (Choice) and Request Status (Choice)
 - A relationship exists between **Work Order** and **User** tables
 - The **Priority** column has the choices: Low, Normal, High, Critical
